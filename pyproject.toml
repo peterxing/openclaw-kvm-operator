@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openclaw-kvm-operator"
+version = "0.1.0"
+description = "PiKVM MCP server and CLI bridge for OpenClaw operator loops"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "mcp>=1.27.0,<2",
+  "requests>=2.32.0",
+  "python-dotenv>=1.0.1",
+]
+authors = [
+  { name = "Peter Xing" }
+]
+keywords = ["openclaw", "mcp", "pikvm", "kvm", "automation"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+
+[project.scripts]
+openclaw-kvm-cli = "openclaw_kvm_operator.cli:main"
+openclaw-kvm-mcp = "openclaw_kvm_operator.mcp_server:main"
+
+[tool.setuptools]
+packages = ["openclaw_kvm_operator"]

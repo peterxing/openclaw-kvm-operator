@@ -1,0 +1,14 @@
+{
+  mcp: {
+    servers: {
+      "openclaw-kvm-operator": {
+        command: "python",
+        args: ["-m", "openclaw_kvm_operator.mcp_server"],
+        cwd: "C:\\path\\to\\openclaw-kvm-operator",
+        env: {
+          PIKVM_WORKSPACE_ROOT: "C:\\path\\to\\openclaw\\workspace",
+        },
+      },
+    },
+  },
+}
